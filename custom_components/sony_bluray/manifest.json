@@ -1,0 +1,13 @@
+{
+  "domain": "sony_bluray",
+  "name": "Sony Blu-ray Player",
+  "codeowners": ["@heatvent"],
+  "config_flow": true,
+  "documentation": "https://github.com/heatvent/ha-sony-bluray",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/heatvent/ha-sony-bluray/issues",
+  "loggers": ["custom_components.sony_bluray"],
+  "requirements": [],
+  "version": "1.0.0"
+}

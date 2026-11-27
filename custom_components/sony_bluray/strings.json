@@ -1,0 +1,59 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Blu-ray player",
+        "description": "The player must be on or in standby with Quick Start and Remote Start turned on. Leave the MAC address empty to read it from the player.",
+        "data": {
+          "host": "Host",
+          "mac": "MAC address",
+          "device_id": "Device ID",
+          "nickname": "Name shown on the player",
+          "pair": "Pair now (shows a PIN on the TV)"
+        },
+        "data_description": {
+          "device_id": "Keep the default if Home Assistant is already registered on the player. Pairing again is then not needed.",
+          "pair": "Only needed the first time, or if the player no longer accepts remote keys. The player must be fully on."
+        }
+      },
+      "pin": {
+        "title": "Enter the PIN",
+        "description": "Enter the 4-digit PIN that the player shows on the TV.",
+        "data": {
+          "pin": "PIN"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "The player does not answer on port 10000. Check the address, and that it is on or in standby with Quick Start on.",
+      "no_mac": "The player did not report its MAC address. Enter it.",
+      "invalid_mac": "Not a valid MAC address.",
+      "pair_unreachable": "Pairing needs the player fully on. Turn it on and try again.",
+      "pair_failed": "The player refused the pairing.",
+      "invalid_pin": "Wrong PIN. Enter the PIN shown on the TV."
+    },
+    "abort": {
+      "already_configured": "This player is already set up."
+    }
+  },
+  "entity": {
+    "remote": {
+      "remote": {
+        "name": "Remote"
+      }
+    },
+    "sensor": {
+      "player_status": {
+        "name": "Status",
+        "state": {
+          "on": "On",
+          "starting": "Starting",
+          "half_on": "Half-on (no remote control)",
+          "stopping": "Turning off",
+          "standby": "Standby",
+          "unreachable": "Unreachable"
+        }
+      }
+    }
+  }
+}
