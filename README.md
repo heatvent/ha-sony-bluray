@@ -68,3 +68,16 @@ data:
   command: [Down, Down, Confirm]
   delay_secs: 0.5
 ```
+
+## Support
+
+- Repository: [github.com/heatvent/ha-sony-bluray](https://github.com/heatvent/ha-sony-bluray)
+- Issues: [github.com/heatvent/ha-sony-bluray/issues](https://github.com/heatvent/ha-sony-bluray/issues)
+
+## Credits
+
+Written by heatvent, developed with [Claude Code](https://claude.com/claude-code).
+
+## License
+
+[MIT](LICENSE). Sony is a trademark of Sony Group Corporation, used only to identify the players it works with.
