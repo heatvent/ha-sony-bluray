@@ -1,6 +1,7 @@
 {
   "domain": "sony_bluray",
   "name": "Sony Blu-ray Player",
+  "categories": ["media_entertainment.tv_streaming"],
   "codeowners": ["@heatvent"],
   "config_flow": true,
   "documentation": "https://github.com/heatvent/ha-sony-bluray",
